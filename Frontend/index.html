@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education AI - Asisten Pendidikan AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Menggunakan marked.js via CDN untuk format teks tebal, miring, dsb (Markdown) -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Kiri -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Education AI</h2>
+            </div>
+            <div class="sidebar-menu">
+                <button class="new-chat-btn" onclick="startNewChat()">+ Obrolan Baru</button>
+                <div id="history-list" class="history-list">
+                    <!-- Daftar riwayat obrolan akan muncul di sini via JavaScript -->
+                </div>
+            </div>
+            <div class="sidebar-footer">
+                <p>Membantu pendidikan dengan dukungan Google AI Studio</p>
+            </div>
+        </aside>
+
+        <!-- Area Obrolan Utama -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <h1>Selamat Datang di Education AI 👋</h1>
+                <p>Asisten belajar pintar untuk segala mata pelajaran</p>
+            </header>
+
+            <div class="chat-container" id="chat-container">
+                <!-- Pesan pembuka dari bot -->
+                <div class="message bot-message">
+                    <div class="avatar bot-avatar">🤖</div>
+                    <div class="message-content">
+                        Halo! Saya Education AI. Kamu mau belajar apa hari ini? Tanyakan saja soal Matematika, Sains, Bahasa, atau konsep pelajaran lainnya!
+                    </div>
+                </div>
+            </div>
+
+            <!-- Area Input -->
+            <div class="input-area">
+                <form id="chat-form" class="input-box">
+                    <button type="button" id="attach-btn" title="Unggah file atau gambar">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" width="24" height="24" fill="currentColor">
+                            <path d="M440-440H200v-80h240v-240h80v240h240v80H520v240h-80v-240Z"/>
+                        </svg>
+                    </button>
+                    <input type="file" id="file-input" style="display: none;" accept="image/*, .pdf, .txt, .doc, .docx" />
+                    <textarea id="user-input" placeholder="Ketik pertanyaan atau soal Anda di sini..." rows="1" required></textarea>
+                    <button type="submit" id="send-btn" title="Kirim Pesan">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                        </svg>
+                    </button>
+                </form>
+                <div class="disclaimer">
+                    Education AI mungkin sesekali memberikan informasi yang kurang tepat. Pastikan Anda melakukan cek ulang ya.
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
